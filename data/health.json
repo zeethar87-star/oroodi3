@@ -1,29 +1,38 @@
 {
-  "lastCheck": "2026-10-29T09:48:06Z",
-  "checkedDateRiyadh": "2026-10-29",
-  "activeOffers": 47,
-  "removedThisRun": [],
-  "withMerchant": 44,
+  "lastCheck": "2026-11-05T10:43:22Z",
+  "checkedDateRiyadh": "2026-11-05",
+  "activeOffers": 39,
+  "removedThisRun": [
+    "snb-amazon-prime-2027-01-14",
+    "alrajhi-shopping-001",
+    "d360-shopping-001",
+    "d360-shopping-003",
+    "d360-shopping-004",
+    "stcbank-shopping-001",
+    "stcbank-shopping-005",
+    "alrajhi-general-005"
+  ],
+  "withMerchant": 36,
   "nextToExpire": [
     {
-      "id": "snb-amazon-prime-2027-01-14",
-      "expiryDate": "2026-10-30"
+      "id": "alrajhi-general-001",
+      "expiryDate": "2026-11-11"
     },
     {
-      "id": "alrajhi-general-005",
-      "expiryDate": "2026-10-30"
+      "id": "snb-ihg-2026-12-03",
+      "expiryDate": "2026-12-03"
     },
     {
-      "id": "alrajhi-shopping-001",
-      "expiryDate": "2026-10-31"
+      "id": "stcbank-dining-002",
+      "expiryDate": "2026-12-21"
     },
     {
-      "id": "d360-shopping-001",
-      "expiryDate": "2026-10-31"
+      "id": "alrajhi-sun-roll-2026-12-24",
+      "expiryDate": "2026-12-24"
     },
     {
-      "id": "d360-shopping-003",
-      "expiryDate": "2026-10-31"
+      "id": "stcbank-shopping-004",
+      "expiryDate": "2026-12-26"
     }
   ],
   "warning": null
