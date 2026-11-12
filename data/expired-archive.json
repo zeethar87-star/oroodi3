@@ -323,6 +323,23 @@
       "promoCode": null,
       "merchantName": "مجموعة طلعت مصطفى",
       "_archivedOn": "2026-11-05"
+    },
+    {
+      "id": "alrajhi-general-001",
+      "title": "حوالات دولية بدون رسوم إلى مصر",
+      "description": "حوالتك الدولية إلى مصر بدون رسوم للحساب والاستلام النقدي عبر تحويل الراجحي",
+      "providerName": "مصرف الراجحي",
+      "providerType": "bank",
+      "offerType": "discount",
+      "value": "0 ريال",
+      "category": "general",
+      "compatibleWith": [],
+      "expiryDate": "2026-11-11",
+      "sourceUrl": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Tahweel/Egypt",
+      "terms": "يسري العرض على جميع قنوات مصرف الراجحي. لا تشمل الحملة الحوالات المنفذة عبر موني غرام و ترانس فاست.",
+      "promoCode": null,
+      "merchantName": null,
+      "_archivedOn": "2026-11-12"
     }
   ]
 }

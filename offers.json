@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-05T10:43:22Z",
+  "lastUpdated": "2026-11-12T10:53:45Z",
   "offers": [
     {
       "id": "stcbank-dining-002",
@@ -586,22 +586,6 @@
       "terms": "يسري باستخدام جميع بطاقات STC Bank.",
       "promoCode": null,
       "merchantName": "سيّار"
-    },
-    {
-      "id": "alrajhi-general-001",
-      "title": "حوالات دولية بدون رسوم إلى مصر",
-      "description": "حوالتك الدولية إلى مصر بدون رسوم للحساب والاستلام النقدي عبر تحويل الراجحي",
-      "providerName": "مصرف الراجحي",
-      "providerType": "bank",
-      "offerType": "discount",
-      "value": "0 ريال",
-      "category": "general",
-      "compatibleWith": [],
-      "expiryDate": "2026-11-11",
-      "sourceUrl": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Tahweel/Egypt",
-      "terms": "يسري العرض على جميع قنوات مصرف الراجحي. لا تشمل الحملة الحوالات المنفذة عبر موني غرام و ترانس فاست.",
-      "promoCode": null,
-      "merchantName": null
     },
     {
       "id": "alrajhi-general-002",
