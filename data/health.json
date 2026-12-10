@@ -1,14 +1,12 @@
 {
-  "lastCheck": "2026-12-03T03:23:24Z",
-  "checkedDateRiyadh": "2026-12-03",
-  "activeOffers": 38,
-  "removedThisRun": [],
-  "withMerchant": 36,
+  "lastCheck": "2026-12-10T03:20:37Z",
+  "checkedDateRiyadh": "2026-12-10",
+  "activeOffers": 37,
+  "removedThisRun": [
+    "snb-ihg-2026-12-03"
+  ],
+  "withMerchant": 35,
   "nextToExpire": [
-    {
-      "id": "snb-ihg-2026-12-03",
-      "expiryDate": "2026-12-03"
-    },
     {
       "id": "stcbank-dining-002",
       "expiryDate": "2026-12-21"
@@ -23,6 +21,10 @@
     },
     {
       "id": "snb-dining-001",
+      "expiryDate": "2026-12-31"
+    },
+    {
+      "id": "alrajhi-shopping-002",
       "expiryDate": "2026-12-31"
     }
   ],
