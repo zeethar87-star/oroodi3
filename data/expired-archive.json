@@ -359,6 +359,23 @@
       "promoCode": null,
       "merchantName": "IHG",
       "_archivedOn": "2026-12-10"
+    },
+    {
+      "id": "stcbank-dining-002",
+      "title": "خصم 15% على منتجات بيت التحميص للقهوة",
+      "description": "قهوتك تقطّرها بنفسك مع خصم 15% على كامل الفاتورة من بيت التحميص باستخدام جميع بطاقات STC Bank.",
+      "providerName": "STC Bank",
+      "providerType": "bank",
+      "offerType": "discount",
+      "value": "15%",
+      "category": "dining",
+      "compatibleWith": [],
+      "expiryDate": "2026-12-21",
+      "sourceUrl": "https://stcbank.com.sa/web/guest/offers",
+      "terms": "يسري على كامل الفاتورة من بيت التحميص باستخدام جميع بطاقات STC Bank.",
+      "promoCode": null,
+      "merchantName": "بيت التحميص",
+      "_archivedOn": "2026-12-24"
     }
   ]
 }

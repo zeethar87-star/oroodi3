@@ -1,14 +1,12 @@
 {
-  "lastCheck": "2026-12-17T03:14:17Z",
-  "checkedDateRiyadh": "2026-12-17",
-  "activeOffers": 37,
-  "removedThisRun": [],
-  "withMerchant": 35,
+  "lastCheck": "2026-12-24T03:14:42Z",
+  "checkedDateRiyadh": "2026-12-24",
+  "activeOffers": 36,
+  "removedThisRun": [
+    "stcbank-dining-002"
+  ],
+  "withMerchant": 34,
   "nextToExpire": [
-    {
-      "id": "stcbank-dining-002",
-      "expiryDate": "2026-12-21"
-    },
     {
       "id": "alrajhi-sun-roll-2026-12-24",
       "expiryDate": "2026-12-24"
@@ -23,6 +21,10 @@
     },
     {
       "id": "alrajhi-shopping-002",
+      "expiryDate": "2026-12-31"
+    },
+    {
+      "id": "d360-shopping-002",
       "expiryDate": "2026-12-31"
     }
   ],
